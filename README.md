@@ -1,8 +1,7 @@
 Laboratory Dilution Calculator
-
 Course: CPIT 110 – Programming and Problem Solving
-
 Topic: Laboratory Dilution Calculator
+
 
 Credits
 
